@@ -28,6 +28,7 @@ Operational efficiency indicators are often calculated manually, making it diffi
 
 ## Repository Structure
 
+```
 smart-factory-oee/
 │
 ├── README.md
@@ -36,6 +37,7 @@ smart-factory-oee/
 ├── database/
 ├── dashboards/
 └── tests/
+```
 
 ## Future Improvements
 
