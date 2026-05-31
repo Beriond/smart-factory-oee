@@ -31,39 +31,11 @@ Operational efficiency indicators are often calculated manually, making it diffi
 smart-factory-oee/
 │
 ├── README.md
-│
 ├── docs/
-│   ├── business_case.md
-│   ├── architecture.md
-│   ├── architecture.png
-│   └── data_model.md
-│
-├── simulator/
-│   ├── machine_a.py
-│   ├── machine_b.py
-│   └── generate_events.py
-│
-├── data/
-│   ├── raw/
-│   └── processed/
-│
+├── src/
 ├── database/
-│   ├── schema.sql
-│   └── views.sql
-│
-├── pipelines/
-│   ├── ingest.py
-│   └── calculate_oee.py
-│
 ├── dashboards/
-│   └── powerbi/
-│
-├── notebooks/
-│   └── exploratory_analysis.ipynb
-│
-├── requirements.txt
-│
-└── .gitignore
+└── tests/
 
 ## Future Improvements
 
